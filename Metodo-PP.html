@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método PP — Rodrigo Flores</title>
+<!-- HOTMART PIXEL — cole aqui o pixel do seu produto -->
+<!-- <script src="https://static.hotmart.com/checkout/widget.min.js"></script> -->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700;900&family=Barlow+Condensed:wght@400;700;900&display=swap');
+  :root{--laranja:#FF6B00;--preto:#0A0A0A;--cinza-escuro:#111;--cinza-medio:#1A1A1A;--cinza-claro:#2A2A2A;--branco:#F5F5F5;--amarelo:#FFD700;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Barlow',sans-serif;background:var(--preto);color:var(--branco);overflow-x:hidden;}
+
+  .pp-hero{background:linear-gradient(160deg,#1a0800 0%,#0A0A0A 50%,#0d0500 100%);padding:80px 20px 60px;text-align:center;position:relative;overflow:hidden;}
+  .pp-hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at center,rgba(255,107,0,.08) 0%,transparent 60%);pointer-events:none;}
+  .badge{display:inline-block;background:var(--laranja);color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:12px;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;margin-bottom:24px;}
+  .pp-hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(42px,8vw,80px);line-height:.95;margin-bottom:16px;letter-spacing:2px;}
+  .pp-hero h1 span{color:var(--laranja);}
+  .pp-hero .sub{font-size:clamp(16px,3vw,22px);color:#aaa;max-width:600px;margin:0 auto 40px;line-height:1.5;}
+  .pp-hero .sub strong{color:var(--branco);}
+  .stat-row{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin-bottom:50px;}
+  .stat .num{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--laranja);line-height:1;}
+  .stat .label{font-size:12px;color:#888;letter-spacing:1px;text-transform:uppercase;}
+  .cta-box{background:rgba(255,107,0,.06);border:1px solid rgba(255,107,0,.3);max-width:500px;margin:0 auto;padding:40px 30px;}
+  .price-from{font-size:14px;color:#888;text-decoration:line-through;margin-bottom:4px;}
+  .price-main{font-family:'Bebas Neue',sans-serif;font-size:64px;color:var(--laranja);line-height:1;margin-bottom:4px;}
+  .price-parcel{font-size:14px;color:#aaa;margin-bottom:24px;}
+  .btn-comprar{display:block;width:100%;background:var(--laranja);color:#000;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:20px;letter-spacing:2px;text-transform:uppercase;padding:18px;border:none;cursor:pointer;transition:all .2s;text-align:center;text-decoration:none;}
+  .btn-comprar:hover{background:var(--amarelo);transform:translateY(-2px);}
+  .garantia{font-size:12px;color:#666;margin-top:12px;text-align:center;}
+  .section{max-width:800px;margin:0 auto;padding:60px 20px;}
+  .section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(32px,6vw,52px);letter-spacing:1px;margin-bottom:8px;}
+  .section-title span{color:var(--laranja);}
+  .section-sub{color:#888;font-size:16px;margin-bottom:40px;}
+  .problema-box{background:var(--cinza-escuro);border-left:4px solid var(--laranja);padding:24px 28px;margin-bottom:16px;font-size:16px;color:#bbb;line-height:1.6;}
+  .problema-box strong{color:var(--branco);}
+  .modulos-grid{display:grid;gap:12px;}
+  .modulo-item{background:var(--cinza-escuro);border:1px solid var(--cinza-claro);padding:20px 24px;display:flex;gap:16px;align-items:flex-start;transition:border-color .2s;}
+  .modulo-item:hover{border-color:var(--laranja);}
+  .modulo-num{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--laranja);line-height:1;min-width:32px;}
+  .modulo-info h4{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:4px;}
+  .modulo-info p{font-size:14px;color:#888;line-height:1.4;}
+  .depo-box{background:var(--cinza-escuro);border:1px solid var(--cinza-claro);padding:24px;margin-bottom:16px;position:relative;}
+  .depo-box::before{content:'"';font-family:'Bebas Neue',sans-serif;font-size:80px;color:var(--laranja);opacity:.3;position:absolute;top:0;left:16px;line-height:1;}
+  .depo-box p{font-size:15px;color:#bbb;line-height:1.6;margin-bottom:12px;padding-top:20px;}
+  .depo-box .autor{font-size:13px;color:var(--laranja);font-weight:700;}
+  .transformacao-list{list-style:none;display:grid;gap:12px;}
+  .transformacao-list li{display:flex;gap:12px;align-items:flex-start;font-size:16px;color:#bbb;line-height:1.5;}
+  .transformacao-list li::before{content:'→';color:var(--laranja);font-weight:900;flex-shrink:0;margin-top:2px;}
+  .divider{height:1px;background:linear-gradient(90deg,transparent,var(--laranja),transparent);margin:0 20px;}
+  .page-footer{text-align:center;padding:40px 20px;border-top:1px solid var(--cinza-claro);color:#555;font-size:13px;}
+  .page-footer strong{color:var(--laranja);}
+</style>
+</head>
+<body>
+
+<div class="pp-hero">
+  <div class="badge">🔥 Mais de 250 alunos transformados</div>
+  <h1>Método <span>PP</span><br>Processamento<br>e Potência</h1>
+  <p class="sub">Aprenda a extrair o <strong>máximo de potência</strong> do seu sistema sem queimar equipamento — com método técnico comprovado em mais de 250 sistemas reais.</p>
+  <div class="stat-row">
+    <div class="stat"><div class="num">250+</div><div class="label">Alunos</div></div>
+    <div class="stat"><div class="num">27</div><div class="label">Anos de Exp.</div></div>
+    <div class="stat"><div class="num">8</div><div class="label">Módulos</div></div>
+    <div class="stat"><div class="num">30</div><div class="label">Dias p/ dominar</div></div>
+  </div>
+  <div class="cta-box">
+    <div class="price-from">De R$597</div>
+    <div class="price-main">R$497</div>
+    <div class="price-parcel">ou 12x de R$51,52 no cartão</div>
+    <!--
+      HOTMART: troque "URL_CHECKOUT_PP" pelo link do checkout do seu produto.
+      Exemplo: https://pay.hotmart.com/XXXXXXXX
+    -->
+    <a href="URL_CHECKOUT_PP" class="btn-comprar">Quero o Método PP Agora</a>
+    <p class="garantia">🔒 Garantia de 7 dias — risco zero</p>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="section-title">O <span>Problema</span> que ninguém resolve</div>
+  <p class="section-sub">Se você já passou por alguma dessas situações, esse curso é pra você:</p>
+  <div class="problema-box"><strong>Gastou caro no sistema e o som não rende</strong> o que deveria. O equipamento tá lá, a potência tá lá — mas o resultado não aparece.</div>
+  <div class="problema-box"><strong>Queimou falante, driver ou módulo</strong> sem entender o motivo. Substituiu, regulou de ouvido, e voltou a queimar.</div>
+  <div class="problema-box"><strong>Não sabe onde está a potência real</strong> do sistema. Não sabe se o módulo tá entregando o que promete — e se o falante tá recebendo certo.</div>
+  <div class="problema-box"><strong>Regula tudo no ouvido</strong> e sabe que tem algo errado, mas não consegue identificar o quê.</div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="section-title">O que você vai <span>aprender</span></div>
+  <p class="section-sub">8 módulos em ordem de aplicação no mundo real:</p>
+  <div class="modulos-grid">
+    <div class="modulo-item"><div class="modulo-num">01</div><div class="modulo-info"><h4>Conhecendo os Sistemas</h4><p>Tipos de paredão, novas tendências, configurações de 3 a 6 vias, SPL e musicalidade</p></div></div>
+    <div class="modulo-item"><div class="modulo-num">02</div><div class="modulo-info"><h4>Etapas do Processamento</h4><p>RCA, High Volt, modos DSP, roteamento, crossover, delay, fase e limiters</p></div></div>
+    <div class="modulo-item"><div class="modulo-num">03</div><div class="modulo-info"><h4>Estrutura de Ganho</h4><p>Equipamentos de medição, estrutura de ganho com e sem mesa de som</p></div></div>
+    <div class="modulo-item"><div class="modulo-num">04</div><div class="modulo-info"><h4>Limiter de Pico e RMS</h4><p>Lei de Ohm aplicada, dinâmica musical, configuração correta de proteção</p></div></div>
+    <div class="modulo-item"><div class="modulo-num">05</div><div class="modulo-info"><h4>Potência em Alto-Falantes</h4><p>Onde está a potência real, dimensionamento de bateria, aplicação prática</p></div></div>
+    <div class="modulo-item"><div class="modulo-num">06</div><div class="modulo-info"><h4>Potência em Drivers</h4><p>Cuidados essenciais, ajustes corretos, segurança e durabilidade</p></div></div>
+    <div class="modulo-item"><div class="modulo-num">07</div><div class="modulo-info"><h4>Paredões de Racha</h4><p>Conceitos do racha, escolha de repertório, paredão real de 6 graves</p></div></div>
+    <div class="modulo-item"><div class="modulo-num">08</div><div class="modulo-info"><h4>Bônus + Certificado</h4><p>Certificado oficial de conclusão do curso</p></div></div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="section-title">O que <span>alunos</span> dizem</div>
+  <div class="depo-box"><p>Antes do Método PP eu regulava tudo no ouvido e vivia queimando driver. Depois do curso entendi de onde vinha o problema. Nunca mais queimei nada.</p><div class="autor">— Aluno do Método PP</div></div>
+  <div class="depo-box"><p>27 anos de experiência num curso de 30 dias. Rodrigo ensina de um jeito que qualquer um entende. Já recuperei o investimento na primeira regulagem que fiz.</p><div class="autor">— Aluno do Método PP</div></div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="section-title">Após o curso você vai <span>conseguir</span></div>
+  <ul class="transformacao-list">
+    <li>Extrair mais pressão com o mesmo equipamento que você já tem</li>
+    <li>Parar de queimar falante, driver e módulo por erro de regulagem</li>
+    <li>Entender elétrica de verdade — não só apertar botão</li>
+    <li>Trabalhar com segurança e desempenho profissional</li>
+    <li>Cobrar pelo serviço e se posicionar acima da média do mercado</li>
+  </ul>
+</div>
+
+<div class="divider"></div>
+
+<div class="section" style="text-align:center;">
+  <div class="section-title">Garanta sua <span>vaga</span></div>
+  <div class="cta-box" style="margin:0 auto;">
+    <div class="price-from">De R$597</div>
+    <div class="price-main">R$497</div>
+    <div class="price-parcel">ou 12x de R$51,52 no cartão</div>
+    <a href="URL_CHECKOUT_PP" class="btn-comprar">Quero o Método PP Agora</a>
+    <p class="garantia">🔒 Garantia de 7 dias — risco zero<br>Se não gostar, devolvemos 100% do seu dinheiro</p>
+  </div>
+</div>
+
+<div class="page-footer">
+  <strong>Rodrigo Flores</strong> — 27 anos de experiência em áudio automotivo<br>
+  Parceiro Stetsom · Lorin Tec System · +250 alunos formados
+</div>
+
+</body>
+</html>
